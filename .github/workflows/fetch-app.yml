@@ -1,6 +1,10 @@
 name: Fetch APP Gold & Silver Rates
 
 on:
+  push:
+    paths:
+      - fetch_app.py
+      - .github/workflows/fetch-app.yml
   schedule:
     - cron: "15 */2 * * *"
   workflow_dispatch:
