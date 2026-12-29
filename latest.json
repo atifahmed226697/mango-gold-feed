@@ -1,0 +1,12 @@
+{
+  "source": "APP (APGJSA rates)",
+  "source_url": "https://www.app.com.pk/business/gold-prices-up-by-rs-1900-per-tola/",
+  "headline": "Gold prices up by Rs.1,900 per tola",
+  "announced_date": "2026-12-29",
+  "fetched_at_utc": "2026-12-29 12:56:34",
+  "gold_24k_tola": 384436.0,
+  "gold_24k_10g": 329591.0,
+  "gold_22k_10g": 302136.0,
+  "silver_tola": 4755.0,
+  "silver_10g": 4076.0
+}
